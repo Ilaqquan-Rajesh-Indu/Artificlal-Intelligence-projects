@@ -1,0 +1,204 @@
+{
+  "version": "1.1",
+  "course": "EN.601.464 Artificial Intelligence - Project 4: Decision Trees",
+  "recordings": {
+    "Q00": {
+      "file": "Q00.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 28.5,
+      "bytes": 288680,
+      "sha256": "08ba9aa3189d94e6b17ccb9210b8db883895bc2b8e9e0d610f5966cfd1ac80ac",
+      "recorded_at": "2026-11-15T18:14:49+00:00",
+      "prompt": "Mic check. Say your full name and your JHED ID. Then, in a sentence or two, say what you think a decision tree does. There is no wrong answer; you will compare it with your final answer at the end.",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q01": {
+      "file": "Q01.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 83.2,
+      "bytes": 824972,
+      "sha256": "d36cdc32e461700bc3f3ab3f55f3248aaf9f4db893539fab2022a4eddcb1adf5",
+      "recorded_at": "2026-11-10T03:28:38+00:00",
+      "prompt": "In your own words, what does entropy measure? Why is a 50/50 group exactly 1 bit, and why is a group where everyone has the same label 0 bits? Think of surprisals. Finish by saying roughly what entropy you got for the real diabetes label and why it is less than 1.",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q02": {
+      "file": "Q02.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 28.4,
+      "bytes": 288441,
+      "sha256": "726d51aedb127c88c69f2bf26c9d868c9bb369856e29cb1e302e3306dcf91a08",
+      "recorded_at": "2026-11-10T03:32:34+00:00",
+      "prompt": "What happened when you ran entropy_from_probabilities on the pure group [1.0, 0.0]? Why is it reasonable to treat 0 times log(0) as 0, and what did you change so that a pure group returns 0?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q03": {
+      "file": "Q03.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 67.8,
+      "bytes": 675437,
+      "sha256": "cebee1d856f2763b7154ea61ca668c4b00c775f8e5317b16dd05a5c1e7b5ba92",
+      "recorded_at": "2026-11-15T18:45:46+00:00",
+      "prompt": "Explain information gain in plain words: what are we comparing before and after asking a question, and why is each child group weighted by its size? On the toy patients, which attribute had the highest gain, and why does that make sense?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q04": {
+      "file": "Q04.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 62.9,
+      "bytes": 628053,
+      "sha256": "16f76ff94726aa0f82e701be1a54a44c03282ba6b43fd0340275a50294d46c0a",
+      "recorded_at": "2026-11-15T18:51:45+00:00",
+      "prompt": "When patient_id was included, information gain picked it as the best attribute. Why does an identifier look so good to information gain, and why would that tree be useless for the next patient? In a sentence or two, what does gain ratio do about it?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q05": {
+      "file": "Q05.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 88.1,
+      "bytes": 862847,
+      "sha256": "9ee3eee08aa9f5753b4f8ea3a3e45a843772dda9f5eb975c3ff93017060100f4",
+      "recorded_at": "2026-11-15T19:36:29+00:00",
+      "prompt": "List every condition under which your id3 function stops splitting and returns a leaf, and say what label that leaf gets in each case. What do you return for an empty branch, and why is the parent's majority the right choice?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q07": {
+      "file": "Q07.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 54.0,
+      "bytes": 534557,
+      "sha256": "2f2f2fd3025f0d8ca90c2c777958b2a06a0648f3aa85b78165cca5af8fa3c284",
+      "recorded_at": "2026-11-15T19:45:34+00:00",
+      "prompt": "HighBP had the second-highest information gain at the root of the toy data, yet it does not appear anywhere in the final tree. Explain how a greedy, recursive algorithm can end up never using a globally useful feature. What is the benefit of splitting greedily?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q06": {
+      "file": "Q06.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 79.8,
+      "bytes": 785562,
+      "sha256": "21d91e3f353403ca30f0bc90d55a1b7d82f6d3d00c0ed70c5e92c8ee15a7c17f",
+      "recorded_at": "2026-11-15T20:09:19+00:00",
+      "prompt": "Your naive predictor returned None for the underweight patient. Where did the tree walk get stuck, and why? Describe your fix and explain why the majority class stored at that node is a sensible fallback.",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q16": {
+      "file": "Q16.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 51.6,
+      "bytes": 524153,
+      "sha256": "91c3f03e95248e1b658177c9ddaf339c5c5ba1d5070fa7c052f21e6ac1a2235d",
+      "recorded_at": "2026-11-16T04:46:20+00:00",
+      "prompt": "You trained on a balanced sample: sensitivity looked great, but precision collapsed at the real 14% prevalence even though it looked fine on a balanced test set. Explain why, using the idea of base rates. Roughly how many false positives per 1,000 screened patients did your model produce?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q17": {
+      "file": "Q17.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 152.5,
+      "bytes": 1453117,
+      "sha256": "2e1559db156355b9cba72f500492e59ecfaee2646d8950322cca4fd20eaf0245",
+      "recorded_at": "2026-11-16T10:42:50+00:00",
+      "prompt": "Capstone. You are presenting to a clinical team deciding whether to deploy a diabetes screening model built from these survey answers. Which model and threshold would you recommend, and roughly what sensitivity and specificity does it deliver? Name two ways it could fail in practice and one ethical or practical concern. Finally, in one sentence: how has your understanding of decision trees changed since your mic check?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q08": {
+      "file": "Q08.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 70.9,
+      "bytes": 681210,
+      "sha256": "1d9016121996ae3b195cf4251688d280839bd8b2fe5bc02d0d5f8a9e073205ca",
+      "recorded_at": "2026-11-16T05:56:57+00:00",
+      "prompt": "Trees of every depth scored about 86% on the real patients. Explain why this happens when only 14% of patients have diabetes (think of the nurse who sends every patient home), and why accuracy alone is a poor way to judge a screening tool. What did sensitivity look like for your shallow trees?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q09": {
+      "file": "Q09.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 52.7,
+      "bytes": 538413,
+      "sha256": "0bd692fc0ffd422522b768ebf51a33f1b54d5311049a898fbf57f338bc8ba1fb",
+      "recorded_at": "2026-11-16T05:59:56+00:00",
+      "prompt": "In your own words, what do sensitivity and specificity measure? For a first-pass diabetes screen, which one matters more and why? Which one matters more for a confirmatory test before starting medication? Think about what each kind of mistake costs the patient.",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q10": {
+      "file": "Q10.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 51.7,
+      "bytes": 511032,
+      "sha256": "2a37f86da01df783cdacdcac82116376babfb6a9e61af6d2c2746a2eb96458ad",
+      "recorded_at": "2026-11-16T06:01:25+00:00",
+      "prompt": "About 14% of the rows in this dataset have an exact duplicate. If the same row lands in both the training fold and the test fold, what happens to the test estimate? Is that leakage, and what would you do about it? Think of a student who has already seen some of the exam questions.",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q11": {
+      "file": "Q11.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 76.1,
+      "bytes": 736466,
+      "sha256": "0150f71afceee6539baf105e4f395de3f31e0827e70f8167705541bc094d4dee",
+      "recorded_at": "2026-11-16T06:04:17+00:00",
+      "prompt": "Describe the shape of the training-error and holdout-error curves as the trees get deeper. What is happening on the right side of the plot, what is it called, and why does training error keep falling anyway? Think of a student who memorises last year's exam word for word.",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q12": {
+      "file": "Q12.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 47.9,
+      "bytes": 455838,
+      "sha256": "eb86626641824e90e3657d4bba78b3e2176b5330caf4ff864e07a7fc1319de79",
+      "recorded_at": "2026-11-16T07:43:40+00:00",
+      "prompt": "Trees A and B were trained on two halves of the same data. How different were they (their first questions, and roughly how often they disagreed)? Why are decision trees called high-variance models, and why might a physician be uneasy about that?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q13": {
+      "file": "Q13.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 64.0,
+      "bytes": 620061,
+      "sha256": "a691da5ad86cf9aeb6549ddd74def1167d2ab76855d1838a9ba44ccb7c9d7a50",
+      "recorded_at": "2026-11-16T07:48:05+00:00",
+      "prompt": "Explain bagging in your own words. In your run, what happened to accuracy and to sensitivity when 25 trees voted at the default 0.5 threshold, and what changed when you lowered the threshold? Why does an ensemble give you that knob when a single tree does not?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q14": {
+      "file": "Q14.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 60.5,
+      "bytes": 592869,
+      "sha256": "cd2e668f6e5b4f200cc25983a5dd13af29cf95f2be585d573fe8621cd21d9a16",
+      "recorded_at": "2026-11-16T07:49:31+00:00",
+      "prompt": "Most of your bagged trees asked the same first question. Why are bootstrapped trees so similar, and why does that limit the benefit of averaging? What does max_features change, and what did you notice in the random-forest run?",
+      "recorder_version": "1.1",
+      "external": false
+    },
+    "Q15": {
+      "file": "Q15.ogg",
+      "mime": "audio/ogg",
+      "duration_s": 54.3,
+      "bytes": 521411,
+      "sha256": "a7167628c8263c5a0abc3ed1275c694f9a4902f212fc3b5872989f45aa37e7d7",
+      "recorded_at": "2026-11-16T08:48:31+00:00",
+      "prompt": "In AdaBoost, what happens to the weight of a patient the stump got wrong, and to one it got right? Why did the first stump's error come out close to the prevalence, and how does the reweighting make later stumps pay attention to the diabetic minority?",
+      "recorder_version": "1.1",
+      "external": false
+    }
+  }
+}
